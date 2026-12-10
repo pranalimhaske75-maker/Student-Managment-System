@@ -44,4 +44,4 @@ python tic_tac_toe.py
 - Restart button
 - Graphical user interface
 ## image
-![ img not found](https://cdn-icons-png.flaticon.com/512/10199/10199746.png)
+![ img not found](https://img.magnific.com/free-photo/vertical-shot-wooden-tic-tac-toe-park_181624-22873.jpg?semt=ais_hybrid&w=740&q=80)
